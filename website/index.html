@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>罗毅 | Yi Luo — 生物材料 / Biomaterials</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #fff;
+    --text: #333;
+    --muted: #666;
+    --accent: #1a5276;
+    --tag: #e8f0f8;
+    --tag-text: #1a5276;
+    --border: #e0e0e0;
+    --shadow: 0 2px 12px rgba(0,0,0,.06);
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.7;
+  }
+  .container { max-width: 780px; margin: 0 auto; padding: 40px 20px; }
+
+  /* Hero */
+  .hero {
+    background: var(--card); border-radius: 12px; padding: 48px 36px;
+    margin-bottom: 28px; box-shadow: var(--shadow); text-align: center;
+  }
+  .hero h1 { font-size: 2rem; color: var(--accent); margin-bottom: 6px; }
+  .hero .subtitle { font-size: 1.05rem; color: var(--muted); margin-bottom: 16px; }
+  .hero .contact-row {
+    display: flex; justify-content: center; gap: 24px; flex-wrap: wrap;
+    font-size: .92rem; color: var(--muted);
+  }
+  .hero .contact-row span { display: flex; align-items: center; gap: 4px; }
+
+  /* Sections */
+  .section {
+    background: var(--card); border-radius: 12px; padding: 36px;
+    margin-bottom: 20px; box-shadow: var(--shadow);
+  }
+  .section h2 {
+    font-size: 1.2rem; color: var(--accent); margin-bottom: 20px;
+    padding-bottom: 10px; border-bottom: 2px solid var(--accent);
+  }
+
+  /* Research item */
+  .research-item { margin-bottom: 24px; }
+  .research-item h3 { font-size: 1.05rem; margin-bottom: 6px; }
+  .research-meta { font-size: .88rem; color: var(--muted); margin-bottom: 10px; }
+  .research-meta span { margin-right: 18px; }
+  .research-item p { font-size: .94rem; margin-bottom: 8px; }
+  .desc-list { padding-left: 20px; font-size: .92rem; }
+  .desc-list li { margin-bottom: 4px; }
+
+  /* Tags */
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .tag {
+    background: var(--tag); color: var(--tag-text);
+    padding: 3px 12px; border-radius: 14px; font-size: .84rem;
+  }
+
+  /* Skills grid */
+  .skill-group { margin-bottom: 18px; }
+  .skill-group h3 { font-size: .96rem; color: var(--accent); margin-bottom: 8px; }
+  .skill-group .tags { gap: 6px; }
+
+  /* Paper */
+  .paper-item {
+    padding: 12px 0; border-bottom: 1px solid var(--border);
+  }
+  .paper-item:last-child { border-bottom: none; }
+  .paper-item .title { font-weight: 600; font-size: .96rem; }
+  .paper-item .meta { font-size: .86rem; color: var(--muted); margin-top: 2px; }
+  .badge {
+    display: inline-block; background: #fff3cd; color: #856404;
+    padding: 1px 8px; border-radius: 4px; font-size: .78rem; margin-left: 6px;
+  }
+
+  /* Awards */
+  .award-item { display: flex; justify-content: space-between; padding: 8px 0; font-size: .94rem; }
+  .award-item .name { font-weight: 500; }
+  .award-item .detail { color: var(--muted); font-size: .86rem; }
+
+  /* Editable hint */
+  .editable { border-bottom: 1px dashed var(--muted); cursor: default; }
+
+  footer { text-align: center; padding: 20px; font-size: .82rem; color: var(--muted); }
+
+  @media (max-width: 600px) {
+    .hero { padding: 32px 20px; }
+    .hero h1 { font-size: 1.5rem; }
+    .section { padding: 24px 18px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>罗毅 <span style="font-weight:400;font-size:1.2rem;">Yi Luo</span></h1>
+    <div class="subtitle">生物材料方向 · 东华大学 生物工程 2023 级</div>
+    <div class="contact-row">
+      <span>📍 上海</span>
+      <span>✉️ yi.luo@mail.dhu.edu.cn</span>
+      <span>🔬 <a href="https://orcid.org/0000-0000-0000-0000" target="_blank">ORCID</a></span>
+    </div>
+  </div>
+
+  <!-- 科研经历 -->
+  <div class="section">
+    <h2>🔬 科研经历 · Research</h2>
+
+    <div class="research-item">
+      <h3>脱细胞基抗菌创面敷料的制备与性能研究</h3>
+      <div class="research-meta">
+        <span>📅 2025.03 – 至今</span>
+        <span>👤 项目负责人</span>
+        <span>👩‍🏫 指导老师：薛雯 副教授</span>
+      </div>
+      <ul class="desc-list">
+        <li>独立负责课题设计、实验实施、数据分析与论文撰写，走通「材料制备 → 理化表征 → 生物学评价 → 动物实验」完整研究流程</li>
+        <li>提出利用 dECM 中酪氨酸残基的内源还原性，可见光驱动原位合成 AgNPs 的绿色抗菌策略，替代传统化学还原负载路线</li>
+        <li>系统优化四个关键参数（光源波长、光源距离、辐照时间、AgNO₃ 浓度），建立光还原动力学与 ECM 稳定化能力同步的机制模型</li>
+        <li>完成体内小鼠全层感染创面模型验证，组织学定量分析显示敷料促进胶原有序沉积与皮肤附属器再生</li>
+      </ul>
+      <div class="tags">
+        <span class="tag">静电纺丝 Electrospinning</span>
+        <span class="tag">脱细胞基质 dECM</span>
+        <span class="tag">银纳米颗粒 AgNPs</span>
+        <span class="tag">光化学还原 Photoreduction</span>
+        <span class="tag">抗菌敷料</span>
+        <span class="tag">创面修复</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 论文 -->
+  <div class="section">
+    <h2>📄 论文 · Publication</h2>
+    <div class="paper-item">
+      <div class="title">
+        One-step fabrication of antibacterial fibrous decellularized matrix for accelerated infected wound healing
+        <span class="badge">Under Review</span>
+      </div>
+      <div class="meta">
+        <strong>Yi Luo*</strong>, Yansheng Wang, Shaoyun Ding, Yang Xiao, Ruojun Guo<br>
+        <em>New Journal of Chemistry</em>, 2026. (独立第一作者兼通讯作者)
+      </div>
+    </div>
+  </div>
+
+  <!-- 实验技能 -->
+  <div class="section">
+    <h2>🧪 实验技能 · Skills</h2>
+
+    <div class="skill-group">
+      <h3>材料制备</h3>
+      <div class="tags">
+        <span class="tag">静电纺丝</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h3>材料表征</h3>
+      <div class="tags">
+        <span class="tag">SEM 扫描电镜</span>
+        <span class="tag">FTIR 红外光谱</span>
+        <span class="tag">XPS 光电子能谱</span>
+        <span class="tag">固体紫外</span>
+        <span class="tag">力学性能测试</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h3>生物学实验</h3>
+      <div class="tags">
+        <span class="tag">细胞培养 (HFF)</span>
+        <span class="tag">CCK-8 细胞毒性</span>
+        <span class="tag">Live/Dead 染色</span>
+        <span class="tag">荧光显微镜</span>
+        <span class="tag">细菌培养 / 抑菌圈</span>
+        <span class="tag">动物实验 (小鼠)</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h3>软件 & 数据分析</h3>
+      <div class="tags">
+        <span class="tag">Origin / GraphPad</span>
+        <span class="tag">ImageJ</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 竞赛获奖 -->
+  <div class="section">
+    <h2>🏆 获奖 · Awards</h2>
+    <div class="award-item">
+      <span class="name">全国大学生合成生物学大赛 · 合成细胞赛道</span>
+      <span class="detail">国家级银奖 · 2025.08</span>
+    </div>
+    <div class="award-item">
+      <span class="name">全国大学生合成生物学大赛 · 常规赛道</span>
+      <span class="detail">国家级银奖 · 2025.08</span>
+    </div>
+  </div>
+
+  <!-- 教育 -->
+  <div class="section">
+    <h2>🎓 教育背景 · Education</h2>
+    <div class="research-item">
+      <h3>东华大学 · 生物工程 本科</h3>
+      <div class="research-meta">
+        <span>📅 2023.09 – 2027.06（预期）</span>
+        <span>📍 上海</span>
+      </div>
+      <p style="font-size:.92rem;">核心课程：生物材料学(94)、纳米医学(93)、物理化学(95)、分子生物学(95)、生物工艺原理(92)、生物大分子实验技术(96)、细胞培养技术(92)</p>
+    </div>
+  </div>
+
+  <!-- 学生工作 -->
+  <div class="section">
+    <h2>📋 学生工作 · Leadership</h2>
+    <div class="award-item">
+      <span class="name">东华大学学生会组织部部长</span>
+    </div>
+    <div class="award-item">
+      <span class="name">科学商店 (Science Shop) 店长</span>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Yi Luo · 东华大学 · 生物材料方向
+</footer>
+
+</body>
+</html>
